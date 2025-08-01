@@ -1,0 +1,37 @@
+body {
+    background-color: blueviolet;
+    margin: 100px;
+}
+
+.header {
+    background: yellowgreen;
+    color: white;
+
+}
+.logo img {
+    width: 100px;
+
+}
+
+
+.principal{
+    background-color: aquamarine;
+    text-align: center;
+    padding: 100px;
+    margin: 100px;
+}
+.segunda {
+    background-color: rgb(255, 127, 176);
+    text-align: center;
+    padding: 100px;
+    margin: 100px;
+    
+}
+.tercera {
+    background-color:rgb(196, 110, 79);
+    text-align: center;
+    padding: 100px;
+    margin: 100px;
+
+}
+       
